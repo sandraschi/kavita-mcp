@@ -66,3 +66,7 @@ reports/
 # Fleet backup
 *.bak
 *.bak.*
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
